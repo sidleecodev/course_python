@@ -5,6 +5,9 @@ Created on Fri Dec  4 10:46:17 2026
 @author: user
 """
 
+# 課堂範例
+# 需要自行開啟資料庫，可以用XAMPP啟動MySQL
+
 import requests
 import pandas as pd
 import datetime

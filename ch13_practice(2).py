@@ -36,6 +36,7 @@ Created on Fri Dec  4 09:02:03 2026
 
 
 # 課堂練習
+# 需要自行開啟資料庫，可以用XAMPP啟動MySQL
 import sqlalchemy as sa
 dbc = 'mysql+pymysql://root:@localhost:3306'
 engine = sa.create_engine(dbc)

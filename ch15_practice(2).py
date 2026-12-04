@@ -6,6 +6,8 @@ Created on Fri Dec  4 13:23:47 2026
 """
 
 # 抓取Youbike 2.0資訊
+# 需要自行開啟資料庫，可以用XAMPP啟動MySQL
+
 import requests
 import pymysql
 import datetime
